@@ -1,6 +1,6 @@
 import './App.css';
 
-import PaletteTheme from './PaletteTheme';
+import FullWidthMenu from './FullWidthMenu'
 
 
 function App(){
@@ -8,7 +8,7 @@ function App(){
 
    return (
  <div className='container'>
-   <PaletteTheme/>
+   <FullWidthMenu/>
  </div>
  );
 }
